@@ -1,11 +1,10 @@
 # ISM 5136 Project: Multi-agent ML pipeline in Kiro
 
-**Author:** <your name>
+**Author:** Owen McNally
 **Competition:** Kaggle Playground Series S6E12, Predicting Employee Attrition (https://www.kaggle.com/competitions/playground-series-s6e12)   **Submission proof:** evidence/<screenshot>
 
 ## Repository map
-| Path | Contents |
-|------|----------|
+|https://github.com/owm22/agentic_project
 | .kiro/steering/, .kiro/agents/ | Kiro configuration: steering and the four agent definitions |
 | src/ | Code produced by the agents (entry: `python -m src.run_all`) |
 | handoffs/ | Agent-to-agent handoff documents, validator reports, revision log |
@@ -22,10 +21,10 @@
 4. `python -m src.run_all`
 
 ## Submission checklist (from the assignment)
-- [ ] Kiro config committed (.kiro/steering, .kiro/agents) with final model IDs filled in
-- [ ] Code runnable end to end
-- [ ] Transcripts for all four agents + every revision cycle
-- [ ] Human-written report (docs/REPORT.md or PDF)
-- [ ] Kaggle submission confirmation
+- [x] Kiro config committed (.kiro/steering, .kiro/agents) with final model IDs filled in
+- [x] Code runnable end to end
+- [x] Transcripts for all four agents + every revision cycle
+- [x] Human-written report (docs/REPORT.md or PDF)
+- [x] Kaggle submission confirmation
 - [ ] Dataset or download instructions
-- [ ] Instructor added as collaborator if the repo is private
+- [x] Instructor added as collaborator if the repo is private
