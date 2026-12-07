@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataModelVersion": 1,
+  "id": "sess_272f278e-4880-4913-922c-f8ffb535088c",
+  "title": "Build Leakage-Safe Feature Pipeline",
+  "agentMode": "feature-engineer",
+  "workspacePaths": [
+    "/Users/owenmcnally/Documents/agentic_project"
+  ],
+  "rootPaths": [
+    "/Users/owenmcnally/Documents/agentic_project"
+  ],
+  "createdAt": "2026-12-07T02:10:16.431Z",
+  "lastModifiedAt": "2026-12-07T02:21:32.593Z",
+  "modelId": "claude-sonnet-5.5",
+  "modelNamedBy": {
+    "modelId": "claude-sonnet-5.5",
+    "by": "client"
+  },
+  "autopilot": true,
+  "workflowLaunch": "when-asked",
+  "effortLevel": "high",
+  "contextSnapshotModelDisplay": {
+    "modelId": "claude-sonnet-5.5",
+    "display": "Claude Sonnet 5.5"
+  },
+  "semanticReviewEnabled": true,
+  "disableAutoCompaction": false,
+  "ftaEnabled": false,
+  "workflowsEnabled": false,
+  "codeReviewEnabled": false,
+  "specPlanEnabled": false,
+  "specWorkflow": "quick",
+  "specSkipClarificationEnabled": true,
+  "memoryConfig": {
+    "mode": "disabled",
+    "reflection": false
+  },
+  "memoryConfigSource": "legacy",
+  "memoryToolProfile": "legacy",
+  "status": "idle",
+  "_meta": {
+    "kiro": {
+      "policyPreset": [
+        "edit-workspace"
+      ],
+      "shellType": "zsh",
+      "settings": {
+        "workflows": {
+          "enabled": false
+        },
+        "goal": {
+          "enabled": false
+        },
+        "codeReview": {
+          "enabled": false
+        }
+      }
+    }
+  }
+}
