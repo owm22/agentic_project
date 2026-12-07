@@ -1,7 +1,7 @@
 # ISM 5136 Project: Multi-agent ML pipeline in Kiro
 
 **Author:** Owen McNally
-**Competition:** Kaggle Playground Series S6E12, Predicting Employee Attrition (https://www.kaggle.com/competitions/playground-series-s6e12)   **Submission proof:** evidence/<screenshot>
+**Competition:** Kaggle Playground Series S6E12, Predicting Employee Attrition (https://www.kaggle.com/competitions/playground-series-s6e12)   **Submission proof:** located in evidence folder.
 
 ## Repository map
 |https://github.com/owm22/agentic_project
