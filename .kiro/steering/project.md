@@ -44,3 +44,5 @@ Files: handoffs/01_eda_findings.md, 02_feature_spec.md, 03_validation_fe_cycle<N
 
 ## Python environment
 - Use the project virtualenv at .venv/ (activate with: source .venv/bin/activate). Record dependencies in requirements.txt and install them there, never globally.
+
+- LightGBM and XGBoost are NOT available (no libomp). Use sklearn's HistGradientBoostingClassifier as the gradient-boosting model; also use logistic regression, random forest / extra trees and one more family.
