@@ -1,0 +1,152 @@
+da93507 Gate 2: validator APPROVE, transcripts, evidence
+ evidence/validator_diff_gate2_cycle1.txt | 13 +------------
+ 1 file changed, 1 insertion(+), 12 deletions(-)
+d1ac0df Gate 2: validator APPROVE, transcripts, evidence
+ evidence/validator_diff_gate2_cycle1.txt           |  12 +
+ handoffs/05_validation_model_cycle1.md             | 119 +++++
+ handoffs/revision_log.md                           |   6 +
+ reports/validation/checks/gate2_checks.py          | 173 +++++++
+ reports/validation/gate2/gate2_results.json        | 504 +++++++++++++++++++++
+ reports/validation/gate2/oof_hgb_rerun.npy         | Bin 0 -> 5597640 bytes
+ reports/validation/gate2/oof_validator_lr.npy      | Bin 0 -> 5597640 bytes
+ reports/validation/gate2_checks.log                |  19 +
+ transcripts/05_validator_gate2_cycle1.md           | 482 ++++++++++++++++++++
+ transcripts/modeler_cycle1_messages.jsonl          |  91 ++++
+ transcripts/modeler_cycle1_session.json            |  61 +++
+ .../messages.jsonl                                 | 102 +++++
+ .../session.json                                   |  61 +++
+ transcripts/validator_gate2_cycle1_messages.jsonl  | 102 +++++
+ transcripts/validator_gate2_cycle1_session.json    |  61 +++
+ 15 files changed, 1793 insertions(+)
+8864301 Modeler: stack, submission, model card, transcripts
+ evidence/modeler_diff_cycle0.txt                   |     18 +
+ handoffs/03_validation_fe_cycle1.md                |     73 +
+ handoffs/04_model_card.md                          |     76 +
+ handoffs/revision_log.md                           |      6 +
+ reports/models/best_hgb.json                       |      1 +
+ reports/models/best_logreg_spline.json             |      1 +
+ reports/models/best_mlp.json                       |      1 +
+ reports/models/final_blend.json                    |     40 +
+ reports/models/final_hgb.json                      |     21 +
+ reports/models/final_logreg_baseline.json          |     18 +
+ reports/models/final_logreg_spline.json            |     18 +
+ reports/models/final_mlp.json                      |     20 +
+ reports/models/log_main.txt                        |    130 +
+ reports/models/log_screen.txt                      |      5 +
+ reports/models/oof_blend.npy                       |    Bin 0 -> 5597640 bytes
+ reports/models/oof_hgb.npy                         |    Bin 0 -> 5597640 bytes
+ reports/models/oof_logreg_baseline.npy             |    Bin 0 -> 5597640 bytes
+ reports/models/oof_logreg_spline.npy               |    Bin 0 -> 5597640 bytes
+ reports/models/oof_mlp.npy                         |    Bin 0 -> 5597640 bytes
+ reports/models/screen.csv                          |      6 +
+ reports/models/test_blend.npy                      |    Bin 0 -> 2399064 bytes
+ reports/models/test_hgb.npy                        |    Bin 0 -> 2399064 bytes
+ reports/models/test_logreg_baseline.npy            |    Bin 0 -> 2399064 bytes
+ reports/models/test_logreg_spline.npy              |    Bin 0 -> 2399064 bytes
+ reports/models/test_mlp.npy                        |    Bin 0 -> 2399064 bytes
+ reports/models/trials_hgb.csv                      |     21 +
+ reports/models/trials_logreg_spline.csv            |     21 +
+ reports/models/trials_mlp.csv                      |     21 +
+ reports/validation/checks/gate1_checks.py          |    194 +
+ reports/validation/gate1_checks.log                |     65 +
+ reports/validation/gate1_checks.txt                |     65 +
+ reports/validation/rerun.log                       |      0
+ reports/validation/rerun1/data                     |      1 +
+ .../rerun1/reports/features/sanity_check.txt       |     29 +
+ .../rerun1/reports/features/verify_full.txt        |     17 +
+ reports/validation/rerun1/sanity.log               |     29 +
+ reports/validation/rerun1/src                      |      1 +
+ reports/validation/rerun1/verify.log               |     17 +
+ reports/validation/rerun2/data                     |      1 +
+ .../rerun2/reports/features/sanity_check.txt       |     29 +
+ .../rerun2/reports/features/verify_full.txt        |     17 +
+ reports/validation/rerun2/sanity.log               |     29 +
+ reports/validation/rerun2/src                      |      1 +
+ reports/validation/rerun2/verify.log               |     17 +
+ src/cv.py                                          |     67 +
+ src/models/__init__.py                             |      0
+ src/models/zoo.py                                  |     74 +
+ src/run_all.py                                     |    132 +
+ submissions/submission.csv                         | 299868 ++++++++++++++++++
+ ...sonl => feature_engineer_cycle0_messages.jsonl} |      0
+ ...n.json => feature_engineer_cycle0_session.json} |      0
+ transcripts/modeler_cycle0_messages.jsonl          |     91 +
+ transcripts/modeler_cycle0_session.json            |     61 +
+ transcripts/validate_cycle0_messages.jsonl         |    102 +
+ transcripts/validate_cycle0_session.json           |     61 +
+ 55 files changed, 301465 insertions(+)
+3a28d4b Feature Engineer: pipeline, spec and transcript
+ handoffs/02_feature_spec.md                        |  94 ++++++++++
+ reports/features/sanity_check.txt                  |  29 +++
+ reports/features/verify_full.txt                   |  17 ++
+ src/features/__init__.py                           |   0
+ src/features/pipeline.py                           | 203 +++++++++++++++++++++
+ src/features/sanity_check.py                       | 113 ++++++++++++
+ src/features/verify_full.py                        |  80 ++++++++
+ .../feature_engineer_session0_messages.jsonl       |  76 ++++++++
+ transcripts/feature_engineer_session0_session.json |  61 +++++++
+ 9 files changed, 673 insertions(+)
+2a3490e Analyst: EDA findings, scripts and transcript
+ docs/.Rhistory        |  0
+ docs/PROMPTS.md       | 30 ++++++++++++++++++++++++++++
+ tools/export_to_md.py | 55 +++++++++++++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 85 insertions(+)
+a9f9867 Analyst: EDA findings, scripts and transcript
+ transcripts/analyst_cycle0_messages.jsonl          | 191 +++++++++++++++++++++
+ transcripts/analyst_cycle0_session.json            |  56 ++++++
+ ...n-sess_cadef7a8-98a0-4153-befc-7dc7a4234b8b.zip | Bin 273929 -> 0 bytes
+ 3 files changed, 247 insertions(+)
+17b201e Analyst: EDA findings, scripts and transcript
+ handoffs/01_eda_findings.md                        | 187 +++++++++++++++++++++
+ reports/eda/01_summary.txt                         |  81 +++++++++
+ reports/eda/02_quality_checks.txt                  | 104 ++++++++++++
+ reports/eda/03_drift.txt                           |  62 +++++++
+ reports/eda/categorical_rate.png                   | Bin 0 -> 80883 bytes
+ reports/eda/correlation_heatmap.png                | Bin 0 -> 63450 bytes
+ reports/eda/high_corr_pairs.csv                    |  16 ++
+ reports/eda/missingness.csv                        |  30 ++++
+ reports/eda/numeric_by_class.png                   | Bin 0 -> 125609 bytes
+ reports/eda/numeric_rate_by_decile.png             | Bin 0 -> 234747 bytes
+ reports/eda/target_distribution.png                | Bin 0 -> 7520 bytes
+ reports/eda/univariate_auc.csv                     |  29 ++++
+ src/eda/01_summary.py                              | 132 +++++++++++++++
+ src/eda/02_quality_checks.py                       | 112 ++++++++++++
+ src/eda/03_drift.py                                |  98 +++++++++++
+ src/eda/04_plots.py                                |  91 ++++++++++
+ src/eda/common.py                                  |  53 ++++++
+ ...n-sess_cadef7a8-98a0-4153-befc-7dc7a4234b8b.zip | Bin 0 -> 273929 bytes
+ 18 files changed, 995 insertions(+)
+3cebc9e Add requirements.txt
+ .kiro/steering/project.md |  2 ++
+ requirements.txt          | 29 +++++++++++++++++++++++++++++
+ 2 files changed, 31 insertions(+)
+3fe492f Initial Kiro agent configuration and project scaffold
+ .gitignore                       | 1 +
+ .kiro/agents/eda-analyst.md      | 1 -
+ .kiro/agents/feature-engineer.md | 1 -
+ .kiro/agents/modeler.md          | 1 -
+ .kiro/agents/validator.md        | 1 -
+ .kiro/steering/project.md        | 3 +++
+ 6 files changed, 4 insertions(+), 4 deletions(-)
+a7f1219 Initial Kiro agent configuration and project scaffold
+ .gitignore                       |  7 +++++++
+ .kiro/agents/eda-analyst.md      | 34 +++++++++++++++++++++++++++++++
+ .kiro/agents/feature-engineer.md | 24 ++++++++++++++++++++++
+ .kiro/agents/modeler.md          | 33 ++++++++++++++++++++++++++++++
+ .kiro/agents/validator.md        | 32 ++++++++++++++++++++++++++++++
+ .kiro/steering/project.md        | 43 ++++++++++++++++++++++++++++++++++++++++
+ README.md                        | 31 +++++++++++++++++++++++++++++
+ data/README.md                   |  9 +++++++++
+ docs/DECISIONS.md                |  4 ++++
+ docs/MODEL_ASSIGNMENT.md         | 12 +++++++++++
+ docs/REPORT_SKELETON.md          | 30 ++++++++++++++++++++++++++++
+ docs/RUNBOOK.md                  | 23 +++++++++++++++++++++
+ docs/START_HERE.md               | 10 ++++++++++
+ handoffs/revision_log.md         |  4 ++++
+ 14 files changed, 296 insertions(+)
+1e29b85 Delete README.md
+ README.md | 1 -
+ 1 file changed, 1 deletion(-)
+b6c5740 Initial commit
+ README.md | 1 +
+ 1 file changed, 1 insertion(+)
