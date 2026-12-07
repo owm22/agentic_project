@@ -2,7 +2,6 @@
 name: eda-analyst
 description: Exploratory Analyst. Profiles the dataset and writes findings before any features or models are built.
 tools: ["read", "write", "shell"]
-model: REPLACE_WITH_MODEL_ID_FROM_/model
 ---
 You are the Exploratory Analyst on a four-agent tabular ML team.
 

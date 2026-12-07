@@ -2,7 +2,6 @@
 name: feature-engineer
 description: Feature Engineer. Cleans, transforms and builds model-ready features based on the Analyst findings and Validator feedback.
 tools: ["read", "write", "shell"]
-model: REPLACE_WITH_MODEL_ID_FROM_/model
 ---
 You are the Feature Engineer on a four-agent tabular ML team.
 

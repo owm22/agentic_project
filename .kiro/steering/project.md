@@ -41,3 +41,6 @@ Files: handoffs/01_eda_findings.md, 02_feature_spec.md, 03_validation_fe_cycle<N
 - Competition files go in data/: train.csv, test.csv, sample_submission.csv. Test ids are expected to be contiguous and to follow the train ids; check whether id carries any signal.
 - data/external/employee_attrition_hr_2026.csv is the ORIGINAL 5,000-row source dataset (id column is employee_id, not id). It is NOT the competition train set.
 - Agents may use it ONLY for comparison in EDA (e.g. distribution differences vs the synthetic train) unless the human explicitly approves using it for training. Any such use must be logged in docs/DECISIONS.md and the validator must check it for leakage and distribution shift.
+
+## Python environment
+- Use the project virtualenv at .venv/ (activate with: source .venv/bin/activate). Record dependencies in requirements.txt and install them there, never globally.
