@@ -26,5 +26,5 @@
 - [x] Transcripts for all four agents + every revision cycle
 - [x] Human-written report (docs/REPORT.md or PDF)
 - [x] Kaggle submission confirmation
-- [ ] Dataset or download instructions
+- [x] Dataset or download instructions
 - [x] Instructor added as collaborator if the repo is private
