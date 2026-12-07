@@ -1,0 +1,81 @@
+=== SHAPES ===
+train (699689, 29) test (299867, 28)
+train memory (MB) 189.7
+test  memory (MB) 81.0
+
+=== DTYPES (train) ===
+id                                 int64
+age                                int64
+job_level                          int64
+monthly_income                     int64
+stock_option_level                 int64
+salary_hike_pct                  float64
+years_at_company                 float64
+total_working_years              float64
+years_since_promotion            float64
+num_prior_companies                int64
+commute_minutes                    int64
+overtime_hours_per_week          float64
+business_travel_days_per_year      int64
+training_hours                     int64
+manager_support_score            float64
+burnout_score                    float64
+engagement_score                 float64
+work_life_balance_score          float64
+performance_rating                 int64
+last_review_score                float64
+perceived_ai_job_risk            float64
+gender                               str
+marital_status                       str
+education_level                      str
+department                           str
+job_role                             str
+work_mode                            str
+uses_ai_tools_at_work               bool
+attrition                           int8
+
+test has target? False
+columns only in train: ['attrition']
+
+=== ID ===
+train id unique: True n= 699689
+test  id unique: True n= 299867
+train id min/max: 0 699688
+test  id min/max: 699689 999555
+id overlap train/test: 0
+train id contiguous 0..n-1: True
+test id contiguous after train: True
+corr(id, target): -0.00077
+attrition rate by id decile:
+_idbin
+0    0.1790
+1    0.1791
+2    0.1780
+3    0.1783
+4    0.1766
+5    0.1752
+6    0.1803
+7    0.1767
+8    0.1782
+9    0.1781
+
+=== DUPLICATES ===
+exact dup rows incl. target: 0
+dup rows on features only: 0
+feature-groups with conflicting labels: 0
+rows in conflicting-label groups: 0
+est. minimum mislabeled rows (minority in conflicts): 0.0
+=> label-noise lower bound (% of train): 0.0
+
+=== TARGET ===
+counts: {0: 575202, 1: 124487}
+attrition rate (P(y=1)): 0.17792
+class balance: minority=1 fraction 0.17792
+constant predictor ROC AUC: 0.5 (by definition 0.5)
+constant predictor logloss: 0.46822
+sample_submission constant value corresponds to rate? check 0.17792 vs 0.17792
+
+=== MISSINGNESS ===
+columns with missing (train): 0
+no missing values in train
+columns with missing (test): 0

@@ -1,0 +1,104 @@
+=== NUMERIC RANGES (train, full) ===
+                                  count     mean      std     min      1%     50%      99%      max
+age                            699689.0    35.45     7.55    21.0    21.0    35.0     53.0     64.0
+job_level                      699689.0     2.83     1.07     1.0     1.0     3.0      5.0      5.0
+monthly_income                 699689.0  6798.91  2230.34  1500.0  2956.0  6405.0  13384.0  21073.0
+stock_option_level             699689.0     0.87     0.85     0.0     0.0     1.0      3.0      3.0
+salary_hike_pct                699689.0    11.79     2.78     0.0     5.1    11.8     18.2     22.6
+years_at_company               699689.0     6.76     3.16     0.0     0.0     7.0     13.6     18.1
+total_working_years            699689.0    11.52     4.59     0.0     1.0    11.9     21.2     30.4
+years_since_promotion          699689.0     1.67     1.29     0.0     0.0     1.4      5.7     11.1
+num_prior_companies            699689.0     1.66     1.13     0.0     0.0     2.0      5.0      8.0
+commute_minutes                699689.0    31.52    17.17     0.0     0.0    35.0     61.0     71.0
+overtime_hours_per_week        699689.0     6.10     3.55     0.0     0.8     5.4     17.4     34.8
+business_travel_days_per_year  699689.0    10.52     7.71     0.0     2.0     7.0     29.0     38.0
+training_hours                 699689.0    22.60     9.39     0.0     0.0    23.0     44.0     49.0
+manager_support_score          699689.0     6.71     1.61     1.0     2.8     6.8     10.0     10.0
+burnout_score                  699689.0     3.87     1.36     1.0     1.0     3.9      7.3     10.0
+engagement_score               699689.0     6.59     1.30     1.0     3.4     6.6      9.5     10.0
+work_life_balance_score        699689.0     6.28     1.04     1.0     3.6     6.3      8.5      9.9
+performance_rating             699689.0     3.62     0.56     2.0     3.0     4.0      5.0      5.0
+last_review_score              699689.0     8.43     0.97     2.9     6.0     8.5     10.0     10.0
+perceived_ai_job_risk          699689.0     4.91     1.67     1.0     1.0     4.9      8.6     10.0
+
+=== NEGATIVE / IMPOSSIBLE VALUES ===
+  (none listed above = no negatives)
+
+=== SCORE COLUMN BOUNDS ===
+  manager_support_score: min=1.0 max=10.0
+  burnout_score: min=1.0 max=10.0
+  engagement_score: min=1.0 max=10.0
+  work_life_balance_score: min=1.0 max=9.9
+  last_review_score: min=2.9 max=10.0
+  perceived_ai_job_risk: min=1.0 max=10.0
+performance_rating values: [2, 3, 4, 5]
+salary_hike_pct range: 0.0 22.6
+
+=== LOGICAL CONSISTENCY CHECKS ===
+years_at_company > total_working_years: 2065 (0.295%)
+total_working_years > age-14 (implausible start age): 17 (0.002%)
+total_working_years > age (impossible): 0 (0.000%)
+years_since_promotion > years_at_company: 876 (0.125%)
+pre-company years (twy-yac) min=-6.7 <0 count=2065
+num_prior_companies>0 but no pre-company tenure: 3342 (0.478%)
+num_prior_companies==0 but >1yr pre-company tenure: 75102 (10.734%)
+
+=== ORDINAL-LOOKING COLUMNS: monotonicity of attrition rate ===
+
+job_level: levels=[1, 2, 3, 4, 5]
+  attrition rate: 1=0.2140(n=63608), 2=0.1948(n=225327), 3=0.1723(n=229405), 4=0.1554(n=127650), 5=0.1420(n=53699)
+  rank-corr(level, rate)=-1.000  (near +-1 => ordinal signal monotone)
+
+education_level: levels=['Bachelors', 'High School', 'Masters', 'PhD']
+  attrition rate: Bachelors=0.1790(n=411363), High School=0.1809(n=38843), Masters=0.1759(n=222235), PhD=0.1745(n=27248)
+
+stock_option_level: levels=[0, 1, 2, 3]
+  attrition rate: 0=0.1846(n=268855), 1=0.1761(n=284635), 2=0.1685(n=111878), 3=0.1716(n=34321)
+  rank-corr(level, rate)=-0.800  (near +-1 => ordinal signal monotone)
+
+performance_rating: levels=[2, 3, 4, 5]
+  attrition rate: 2=0.4106(n=6885), 3=0.2611(n=273225), 4=0.1231(n=400012), 5=0.0556(n=19567)
+  rank-corr(level, rate)=-1.000  (near +-1 => ordinal signal monotone)
+
+uses_ai_tools_at_work: levels=[False, True]
+  attrition rate: False=0.1789(n=274390), True=0.1773(n=425299)
+
+=== UNIVARIATE AUC (full train) ===
+                          feature           type  auc_abs  auc_raw
+0                engagement_score        numeric   0.7785   0.2215
+1                   burnout_score        numeric   0.7784   0.7784
+2           manager_support_score        numeric   0.7136   0.2864
+3         work_life_balance_score        numeric   0.6812   0.3188
+4         overtime_hours_per_week        numeric   0.6643   0.6643
+5              performance_rating        numeric   0.6245   0.3755
+6                 salary_hike_pct        numeric   0.6227   0.3773
+7           years_since_promotion        numeric   0.5859   0.5859
+8                       work_mode  cat(mean-enc)   0.5787   0.5787
+9           perceived_ai_job_risk        numeric   0.5785   0.5785
+10                commute_minutes        numeric   0.5729   0.5729
+11              last_review_score        numeric   0.5650   0.4350
+12                 monthly_income        numeric   0.5407   0.4593
+13                      job_level        numeric   0.5384   0.4616
+14               years_at_company        numeric   0.5341   0.4659
+15            total_working_years        numeric   0.5255   0.4745
+16                            age        numeric   0.5249   0.4751
+17            num_prior_companies        numeric   0.5243   0.5243
+18                       job_role  cat(mean-enc)   0.5174   0.5174
+19                 training_hours        numeric   0.5128   0.5128
+20             stock_option_level        numeric   0.5107   0.4893
+21                     department  cat(mean-enc)   0.5084   0.5084
+22  business_travel_days_per_year        numeric   0.5069   0.5069
+23                 marital_status  cat(mean-enc)   0.5037   0.5037
+24                education_level  cat(mean-enc)   0.5030   0.5030
+25                         gender  cat(mean-enc)   0.5025   0.5025
+26          uses_ai_tools_at_work        numeric   0.5013   0.4987
+27          uses_ai_tools_at_work           bool   0.5013   0.4987
+
+=== CATEGORICAL CARDINALITY ===
+  gender: 4 levels
+  marital_status: 3 levels
+  education_level: 4 levels
+  department: 8 levels
+  job_role: 25 levels
+  work_mode: 3 levels
+  uses_ai_tools_at_work: 2 levels

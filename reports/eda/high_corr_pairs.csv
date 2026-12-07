@@ -1,0 +1,16 @@
+f1,f2,corr
+years_at_company,total_working_years,0.817
+age,total_working_years,0.769
+job_level,monthly_income,0.76
+job_level,years_at_company,0.717
+age,job_level,0.665
+manager_support_score,engagement_score,0.658
+job_level,total_working_years,0.656
+age,years_at_company,0.644
+overtime_hours_per_week,work_life_balance_score,-0.624
+monthly_income,years_at_company,0.612
+burnout_score,work_life_balance_score,-0.589
+burnout_score,engagement_score,-0.587
+monthly_income,total_working_years,0.575
+age,monthly_income,0.559
+overtime_hours_per_week,burnout_score,0.553
