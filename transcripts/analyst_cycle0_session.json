@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataModelVersion": 1,
+  "id": "sess_cadef7a8-98a0-4153-befc-7dc7a4234b8b",
+  "title": "Analyze Competition Dataset With EDA",
+  "agentMode": "eda-analyst",
+  "workspacePaths": [
+    "/Users/owenmcnally/Documents/agentic_project"
+  ],
+  "rootPaths": [
+    "/Users/owenmcnally/Documents/agentic_project"
+  ],
+  "createdAt": "2026-12-07T01:48:23.617Z",
+  "lastModifiedAt": "2026-12-07T01:59:08.248Z",
+  "modelId": "auto",
+  "autopilot": true,
+  "workflowLaunch": "when-asked",
+  "contextSnapshotModelDisplay": {
+    "modelId": "auto",
+    "display": "Auto (model selected dynamically on the server)"
+  },
+  "semanticReviewEnabled": true,
+  "disableAutoCompaction": false,
+  "ftaEnabled": false,
+  "workflowsEnabled": false,
+  "codeReviewEnabled": false,
+  "specPlanEnabled": false,
+  "specWorkflow": "quick",
+  "specSkipClarificationEnabled": true,
+  "memoryConfig": {
+    "mode": "disabled",
+    "reflection": false
+  },
+  "memoryConfigSource": "legacy",
+  "memoryToolProfile": "legacy",
+  "status": "idle",
+  "_meta": {
+    "kiro": {
+      "policyPreset": [
+        "edit-workspace"
+      ],
+      "shellType": "zsh",
+      "settings": {
+        "workflows": {
+          "enabled": false
+        },
+        "goal": {
+          "enabled": false
+        },
+        "codeReview": {
+          "enabled": false
+        }
+      }
+    }
+  }
+}
