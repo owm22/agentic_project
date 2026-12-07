@@ -1,0 +1,12 @@
+ M handoffs/revision_log.md
+?? evidence/validator_diff_gate2_cycle1.txt
+?? handoffs/05_validation_model_cycle1.md
+?? reports/validation/checks/gate2_checks.py
+?? reports/validation/gate2/
+?? reports/validation/gate2_checks.log
+?? transcripts/05_validator_gate2_cycle1.md
+?? transcripts/modeler_cycle1_messages.jsonl
+?? transcripts/modeler_cycle1_session.json
+?? transcripts/sess_fe182d40-5b98-40ba-af17-5494b902dea5/
+?? transcripts/validator_gate2_cycle1_messages.jsonl
+?? transcripts/validator_gate2_cycle1_session.json
