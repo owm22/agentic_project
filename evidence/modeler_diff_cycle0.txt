@@ -1,0 +1,18 @@
+ M handoffs/revision_log.md
+ D transcripts/feature_engineer_session0_messages.jsonl
+ D transcripts/feature_engineer_session0_session.json
+?? evidence/
+?? handoffs/03_validation_fe_cycle1.md
+?? handoffs/04_model_card.md
+?? reports/models/
+?? reports/validation/
+?? src/cv.py
+?? src/models/
+?? src/run_all.py
+?? submissions/
+?? transcripts/feature_engineer_cycle0_messages.jsonl
+?? transcripts/feature_engineer_cycle0_session.json
+?? transcripts/modeler_cycle0_messages.jsonl
+?? transcripts/modeler_cycle0_session.json
+?? transcripts/validate_cycle0_messages.jsonl
+?? transcripts/validate_cycle0_session.json

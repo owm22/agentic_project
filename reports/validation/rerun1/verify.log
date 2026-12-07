@@ -1,0 +1,17 @@
+train (699689, 29), test (299867, 28); dtypes of gender/bool: str/bool
+[tree   groups=consistency                 ] shapes (559751, 50) (139938, 50) (299867, 50) cols_match=True nan_or_inf=0 deterministic=True (3s)
+[tree   groups=consistency+wellbeing+tenure_comp] shapes (559751, 58) (139938, 58) (299867, 58) cols_match=True nan_or_inf=0 deterministic=True (2s)
+[linear groups=consistency                 ] shapes (559751, 50) (139938, 50) (299867, 50) cols_match=True nan_or_inf=0 deterministic=True (3s)
+[linear groups=consistency+wellbeing+tenure_comp] shapes (559751, 58) (139938, 58) (299867, 58) cols_match=True nan_or_inf=0 deterministic=True (3s)
+
+Consistency flag counts on full train (EDA: 2065 / 876 / 3342 / 17):
+  flag_tenure_gt_career          2065
+  flag_promo_gt_tenure           876
+  flag_prior_no_pretenure        3342
+  flag_career_start_too_young    17
+  rows with >=1 flag: 5399
+  attrition rate flagged vs not: 0.2076 vs 0.1777
+
+Smoke fits on the 20% holdout (pipeline check only, not tuned, not a reported score):
+  tree   holdout AUC 0.8350
+  linear holdout AUC 0.8314

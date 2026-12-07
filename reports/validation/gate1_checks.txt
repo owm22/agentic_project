@@ -1,0 +1,65 @@
+== C1 ID and row integrity ==
+train (699689, 29) test (299867, 28) sample_sub (299867, 2) cols=['id', 'attrition']
+train id unique=True test id unique=True overlap=0
+sample_sub ids == test ids in order: True
+attrition values: {'No': 575202, 'Yes': 124487}
+missing cells train=0 test=0
+
+== C2 full-data transform: index alignment, dtypes, TE behaviour ==
+shapes (559751, 50) (139938, 50) (299867, 50); n_cols default=50
+Xte index == test index: True; Xtr index == train.iloc[tr] index: True
+output dtypes: {dtype('float64'): 44, dtype('int8'): 6}
+TargetEncoder cv object: StratifiedKFold(n_splits=5, random_state=42, shuffle=True); categories=25
+TE train-fold cross-fitted AUC=0.5156  in-sample transform(train) AUC=0.5176  held-out AUC=0.5151
+cross-fitted vs in-sample TE differ: max|diff|=0.00623 (nonzero => cross-fitting active)
+non-TE columns identical fit_transform vs transform(train): True
+fit_transform(train) deterministic across runs: True
+one-hot columns: ['gender_Female', 'gender_Male', 'gender_Other', 'marital_status_Divorced', 'marital_status_Married', 'marital_status_Single', 'education_level_Bachelors', 'education_level_High School', 'education_level_Masters', 'education_level_PhD', 'department_Customer Support', 'department_Engineering', 'department_Finance', 'department_Human Resources', 'department_Marketing', 'department_Operations', 'department_Research & Development', 'department_Sales', 'work_mode_Hybrid', 'work_mode_Onsite', 'work_mode_Remote']
+natural 'Other' level collisions checked on ['gender', 'marital_status', 'education_level', 'department', 'work_mode', 'job_role']
+  flag_tenure_gt_career        train mean 0.00295 test mean 0.00293 (train sum 2065)
+  flag_promo_gt_tenure         train mean 0.00125 test mean 0.00122 (train sum 876)
+  flag_prior_no_pretenure      train mean 0.00478 test mean 0.00478 (train sum 3342)
+  flag_career_start_too_young  train mean 0.00002 test mean 0.00001 (train sum 17)
+  n_consistency_flags          train mean 0.00900 test mean 0.00894 (train sum 6300)
+rows >=1 flag: 5399  rate flagged 0.2076 vs 0.1777
+EDA '0 prior companies but >1yr pre-tenure' rows: 75102 (0.1073); rate 0.1571 vs 0.1804
+
+== C3 linear family: effect of Winsorizer on binary / rare columns ==
+  flag_tenure_gt_career        clip=[0,1] post-transform std=1.0000 n_unique=2
+  flag_promo_gt_tenure         clip=[0,1] post-transform std=1.0000 n_unique=2
+  flag_prior_no_pretenure      clip=[0,1] post-transform std=1.0000 n_unique=2
+  flag_career_start_too_young  clip=[0,0] post-transform std=0.0000 n_unique=1
+  n_consistency_flags          clip=[0,2] post-transform std=1.0000 n_unique=3
+  uses_ai_tools_at_work        clip=[0,1] post-transform std=1.0000 n_unique=2
+constant columns after linear transform (full 80% fit): ['flag_career_start_too_young']
+constant columns after linear transform (32k fit): ['flag_career_start_too_young']
+
+== C4 unseen and missing values at prediction time ==
+unseen department row one-hot sum=0.0 (0 => all-zero, handled)
+unseen job_role TE=0.1779; train prior=0.1779
+rare gender row: gender_Other=1.0
+NaN in department: OK, output NaN count=0
+   linear family NaN in department: output NaN count=0
+NaN in monthly_income: OK, output NaN count=1
+   linear family NaN in monthly_income: output NaN count=1
+NaN in uses_ai_tools_at_work: raises IntCastingNaNError: Cannot convert non-finite values (NA or inf) to integer. Replace or remove non-finite valu
+   linear family NaN in uses_ai_tools_at_work: raises IntCastingNaNError: Cannot convert non-finite values (NA or inf) to integer. Replace or remove non-finite valu
+missing column at fit: ValueError (Missing input columns: ['age'])
+missing column at transform: KeyError
+
+== C5 independent re-check on a different 40k sample (seed 2024, folds seed 7) ==
+  tree base        AUC 0.8294 (sd 0.0020) paired diff vs base +0.0000 (sd 0.0000)
+  tree default     AUC 0.8293 (sd 0.0021) paired diff vs base -0.0001 (sd 0.0005)
+  tree all         AUC 0.8282 (sd 0.0020) paired diff vs base -0.0012 (sd 0.0014)
+  linear base      AUC 0.8301 (sd 0.0023) paired diff vs base +0.0000 (sd 0.0000)
+  linear default   AUC 0.8301 (sd 0.0024) paired diff vs base -0.0000 (sd 0.0001)
+  linear all       AUC 0.8302 (sd 0.0024) paired diff vs base +0.0001 (sd 0.0005)
+  permuted y, tree all:   0.4933
+  permuted y, linear all: 0.4963
+
+== C6 TE cross-fit AUC by training size (anti-correlation check) ==
+  n_train=  32000: cross-fitted train AUC 0.5112  held-out AUC 0.5135  corr(train TE, held-out-style TE) 0.950
+  n_train= 160000: cross-fitted train AUC 0.5158  held-out AUC 0.5154  corr(train TE, held-out-style TE) 0.982
+  n_train= 559751: cross-fitted train AUC 0.5156  held-out AUC 0.5151  corr(train TE, held-out-style TE) 0.990
+
+Elapsed 18s

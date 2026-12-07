@@ -1,0 +1,130 @@
+[I 2026-12-06 22:00:55,742] A new study created in memory with name: no-name-6b555378-0671-4077-b617-6dd803bfa2cf
+22:00:57 tune logreg_spline 0 0.82926
+[I 2026-12-06 22:00:57,613] Trial 0 finished with value: 0.8292622230674978 and parameters: {'C': 0.03148911647956861}. Best is trial 0 with value: 0.8292622230674978.
+22:00:59 tune logreg_spline 1 0.82964
+[I 2026-12-06 22:00:59,703] Trial 1 finished with value: 0.8296449425706611 and parameters: {'C': 6.3512210106407005}. Best is trial 1 with value: 0.8296449425706611.
+22:01:01 tune logreg_spline 2 0.82959
+[I 2026-12-06 22:01:01,586] Trial 2 finished with value: 0.8295935917551479 and parameters: {'C': 0.847180141881998}. Best is trial 1 with value: 0.8296449425706611.
+22:01:03 tune logreg_spline 3 0.82957
+[I 2026-12-06 22:01:03,602] Trial 3 finished with value: 0.8295717044625297 and parameters: {'C': 0.24810409748678114}. Best is trial 1 with value: 0.8296449425706611.
+22:01:05 tune logreg_spline 4 0.82747
+[I 2026-12-06 22:01:05,109] Trial 4 finished with value: 0.8274731497523856 and parameters: {'C': 0.004207988669606638}. Best is trial 1 with value: 0.8296449425706611.
+22:01:06 tune logreg_spline 5 0.82748
+[I 2026-12-06 22:01:06,617] Trial 5 finished with value: 0.8274811863359642 and parameters: {'C': 0.004207053950287938}. Best is trial 1 with value: 0.8296449425706611.
+22:01:08 tune logreg_spline 6 0.82529
+[I 2026-12-06 22:01:08,008] Trial 6 finished with value: 0.8252867906263739 and parameters: {'C': 0.0017073967431528124}. Best is trial 1 with value: 0.8296449425706611.
+22:01:10 tune logreg_spline 7 0.82981
+[I 2026-12-06 22:01:10,524] Trial 7 finished with value: 0.8298056441597405 and parameters: {'C': 2.915443189153755}. Best is trial 7 with value: 0.8298056441597405.
+22:01:12 tune logreg_spline 8 0.82959
+[I 2026-12-06 22:01:12,480] Trial 8 finished with value: 0.8295884859356578 and parameters: {'C': 0.25378155082656645}. Best is trial 7 with value: 0.8298056441597405.
+22:01:14 tune logreg_spline 9 0.82961
+[I 2026-12-06 22:01:14,505] Trial 9 finished with value: 0.8296106530866197 and parameters: {'C': 0.6796578090758157}. Best is trial 7 with value: 0.8298056441597405.
+22:01:17 tune logreg_spline 10 0.82985
+[I 2026-12-06 22:01:17,099] Trial 10 finished with value: 0.8298463667393255 and parameters: {'C': 7.562289287222127}. Best is trial 10 with value: 0.8298463667393255.
+22:01:19 tune logreg_spline 11 0.82981
+[I 2026-12-06 22:01:19,688] Trial 11 finished with value: 0.8298112522657041 and parameters: {'C': 6.051195987836163}. Best is trial 10 with value: 0.8298463667393255.
+22:01:22 tune logreg_spline 12 0.82984
+[I 2026-12-06 22:01:22,249] Trial 12 finished with value: 0.8298425052411361 and parameters: {'C': 8.341812496497036}. Best is trial 10 with value: 0.8298463667393255.
+22:01:25 tune logreg_spline 13 0.82991
+[I 2026-12-06 22:01:25,307] Trial 13 finished with value: 0.8299107642408844 and parameters: {'C': 1.9869765513361002}. Best is trial 13 with value: 0.8299107642408844.
+22:01:28 tune logreg_spline 14 0.82985
+[I 2026-12-06 22:01:28,135] Trial 14 finished with value: 0.8298519228846196 and parameters: {'C': 1.8452370639326283}. Best is trial 13 with value: 0.8299107642408844.
+22:01:30 tune logreg_spline 15 0.82962
+[I 2026-12-06 22:01:30,375] Trial 15 finished with value: 0.8296215383911244 and parameters: {'C': 1.3392037531258418}. Best is trial 13 with value: 0.8299107642408844.
+22:01:32 tune logreg_spline 16 0.82947
+[I 2026-12-06 22:01:32,270] Trial 16 finished with value: 0.829472493312279 and parameters: {'C': 0.08872290199542608}. Best is trial 13 with value: 0.8299107642408844.
+22:01:34 tune logreg_spline 17 0.82967
+[I 2026-12-06 22:01:34,673] Trial 17 finished with value: 0.8296695154094706 and parameters: {'C': 2.132727044605539}. Best is trial 13 with value: 0.8299107642408844.
+22:01:37 tune logreg_spline 18 0.82961
+[I 2026-12-06 22:01:37,193] Trial 18 finished with value: 0.8296064752664587 and parameters: {'C': 0.32586530671334907}. Best is trial 13 with value: 0.8299107642408844.
+22:01:39 tune logreg_spline 19 0.82937
+[I 2026-12-06 22:01:39,248] Trial 19 finished with value: 0.8293694079015689 and parameters: {'C': 0.04869579694795472}. Best is trial 13 with value: 0.8299107642408844.
+[I 2026-12-06 22:01:39,691] A new study created in memory with name: no-name-62c09d0b-5342-4b4f-a965-ece5b9c9e702
+22:01:50 tune hgb 0 0.82967
+[I 2026-12-06 22:01:50,044] Trial 0 finished with value: 0.8296696257119449 and parameters: {'learning_rate': 0.04253785095737978, 'max_leaf_nodes': 61, 'min_samples_leaf': 178, 'l2_regularization': 1.2067245262919604}. Best is trial 0 with value: 0.8296696257119449.
+22:02:01 tune hgb 1 0.831
+[I 2026-12-06 22:02:01,297] Trial 1 finished with value: 0.8310000148479894 and parameters: {'learning_rate': 0.027387719060363636, 'max_leaf_nodes': 16, 'min_samples_leaf': 23, 'l2_regularization': 10.275417738969418}. Best is trial 1 with value: 0.8310000148479894.
+22:02:08 tune hgb 2 0.83002
+[I 2026-12-06 22:02:08,009] Trial 2 finished with value: 0.8300200493799199 and parameters: {'learning_rate': 0.06714944960321372, 'max_leaf_nodes': 47, 'min_samples_leaf': 21, 'l2_regularization': 23.577305025968315}. Best is trial 1 with value: 0.8310000148479894.
+22:02:11 tune hgb 3 0.83022
+[I 2026-12-06 22:02:11,543] Trial 3 finished with value: 0.8302246121553516 and parameters: {'learning_rate': 0.10702082748695269, 'max_leaf_nodes': 19, 'min_samples_leaf': 34, 'l2_regularization': 0.04342298948286135}. Best is trial 1 with value: 0.8310000148479894.
+22:02:21 tune hgb 4 0.8302
+[I 2026-12-06 22:02:21,481] Trial 4 finished with value: 0.830204415863475 and parameters: {'learning_rate': 0.03691990689655602, 'max_leaf_nodes': 37, 'min_samples_leaf': 72, 'l2_regularization': 0.10295300642650058}. Best is trial 1 with value: 0.8310000148479894.
+22:02:26 tune hgb 5 0.83064
+[I 2026-12-06 22:02:26,886] Trial 5 finished with value: 0.8306449520949609 and parameters: {'learning_rate': 0.06861811172897295, 'max_leaf_nodes': 15, 'min_samples_leaf': 47, 'l2_regularization': 0.18788173075973932}. Best is trial 1 with value: 0.8310000148479894.
+22:02:35 tune hgb 6 0.82973
+[I 2026-12-06 22:02:35,866] Trial 6 finished with value: 0.8297330067898775 and parameters: {'learning_rate': 0.050132478040090245, 'max_leaf_nodes': 51, 'min_samples_leaf': 36, 'l2_regularization': 0.6138404389007991}. Best is trial 1 with value: 0.8310000148479894.
+22:02:40 tune hgb 7 0.83091
+[I 2026-12-06 22:02:40,360] Trial 7 finished with value: 0.8309133234843616 and parameters: {'learning_rate': 0.06598254106850841, 'max_leaf_nodes': 10, 'min_samples_leaf': 122, 'l2_regularization': 0.03916814960230875}. Best is trial 1 with value: 0.8310000148479894.
+22:02:54 tune hgb 8 0.82994
+[I 2026-12-06 22:02:54,901] Trial 8 finished with value: 0.8299420153931352 and parameters: {'learning_rate': 0.022801012086890945, 'max_leaf_nodes': 61, 'min_samples_leaf': 361, 'l2_regularization': 6.469870699850824}. Best is trial 1 with value: 0.8310000148479894.
+22:03:01 tune hgb 9 0.83102
+[I 2026-12-06 22:03:01,647] Trial 9 finished with value: 0.8310217225572402 and parameters: {'learning_rate': 0.036947555090743565, 'max_leaf_nodes': 13, 'min_samples_leaf': 154, 'l2_regularization': 0.3392060513051208}. Best is trial 9 with value: 0.8310217225572402.
+22:03:08 tune hgb 10 0.83114
+[I 2026-12-06 22:03:08,769] Trial 10 finished with value: 0.8311366768788163 and parameters: {'learning_rate': 0.03900825662200546, 'max_leaf_nodes': 11, 'min_samples_leaf': 187, 'l2_regularization': 6.072294838513119}. Best is trial 10 with value: 0.8311366768788163.
+22:03:16 tune hgb 11 0.83111
+[I 2026-12-06 22:03:16,401] Trial 11 finished with value: 0.8311142745374545 and parameters: {'learning_rate': 0.031060725901857905, 'max_leaf_nodes': 8, 'min_samples_leaf': 182, 'l2_regularization': 1.0318714048536475}. Best is trial 10 with value: 0.8311366768788163.
+22:03:24 tune hgb 12 0.83127
+[I 2026-12-06 22:03:24,671] Trial 12 finished with value: 0.8312679669056697 and parameters: {'learning_rate': 0.0361407764760267, 'max_leaf_nodes': 9, 'min_samples_leaf': 253, 'l2_regularization': 10.639775608081862}. Best is trial 12 with value: 0.8312679669056697.
+22:03:34 tune hgb 13 0.83124
+[I 2026-12-06 22:03:34,633] Trial 13 finished with value: 0.8312416018795513 and parameters: {'learning_rate': 0.04369393495145314, 'max_leaf_nodes': 9, 'min_samples_leaf': 312, 'l2_regularization': 18.480456273347322}. Best is trial 12 with value: 0.8312679669056697.
+22:03:42 tune hgb 14 0.83058
+[I 2026-12-06 22:03:42,637] Trial 14 finished with value: 0.8305755134968514 and parameters: {'learning_rate': 0.05472268367144221, 'max_leaf_nodes': 25, 'min_samples_leaf': 193, 'l2_regularization': 7.4028077286376}. Best is trial 12 with value: 0.8312679669056697.
+22:03:52 tune hgb 15 0.83125
+[I 2026-12-06 22:03:52,567] Trial 15 finished with value: 0.8312530751600549 and parameters: {'learning_rate': 0.030588018198697494, 'max_leaf_nodes': 12, 'min_samples_leaf': 378, 'l2_regularization': 19.75259774860185}. Best is trial 12 with value: 0.8312679669056697.
+22:04:01 tune hgb 16 0.83085
+[I 2026-12-06 22:04:01,717] Trial 16 finished with value: 0.830852833060527 and parameters: {'learning_rate': 0.028605439024578145, 'max_leaf_nodes': 23, 'min_samples_leaf': 206, 'l2_regularization': 7.788071454148655}. Best is trial 12 with value: 0.8312679669056697.
+22:04:11 tune hgb 17 0.83115
+[I 2026-12-06 22:04:11,669] Trial 17 finished with value: 0.8311532350122238 and parameters: {'learning_rate': 0.02741205505341982, 'max_leaf_nodes': 14, 'min_samples_leaf': 307, 'l2_regularization': 2.2490511925517525}. Best is trial 12 with value: 0.8312679669056697.
+22:04:24 tune hgb 18 0.83088
+[I 2026-12-06 22:04:24,418] Trial 18 finished with value: 0.8308770394398767 and parameters: {'learning_rate': 0.021117713617349165, 'max_leaf_nodes': 25, 'min_samples_leaf': 394, 'l2_regularization': 17.625195335400186}. Best is trial 12 with value: 0.8312679669056697.
+22:04:30 tune hgb 19 0.83077
+[I 2026-12-06 22:04:30,411] Trial 19 finished with value: 0.830766367771392 and parameters: {'learning_rate': 0.06321802845706104, 'max_leaf_nodes': 21, 'min_samples_leaf': 384, 'l2_regularization': 8.583090048319159}. Best is trial 12 with value: 0.8312679669056697.
+[I 2026-12-06 22:04:30,762] A new study created in memory with name: no-name-e4740524-821d-456e-9963-c3009ba8312c
+/Users/owenmcnally/Documents/agentic_project/.venv/lib/python3.14/site-packages/sklearn/neural_network/_multilayer_perceptron.py:785: ConvergenceWarning: Stochastic Optimizer: Maximum iterations (40) reached and the optimization hasn't converged yet.
+  warnings.warn(
+22:04:35 tune mlp 0 0.82563
+[I 2026-12-06 22:04:35,759] Trial 0 finished with value: 0.8256313618820786 and parameters: {'h1': 64, 'h2': 16, 'alpha': 4.207053950287933e-05, 'lr': 0.0003532568919866396}. Best is trial 0 with value: 0.8256313618820786.
+22:04:38 tune mlp 1 0.82558
+[I 2026-12-06 22:04:38,713] Trial 1 finished with value: 0.8255769818506814 and parameters: {'h1': 32, 'h2': 32, 'alpha': 0.02136832907235875, 'lr': 0.0005452146684780461}. Best is trial 0 with value: 0.8256313618820786.
+22:04:42 tune mlp 2 0.82782
+[I 2026-12-06 22:04:42,515] Trial 2 finished with value: 0.8278231276525102 and parameters: {'h1': 128, 'h2': 16, 'alpha': 0.0001461896279370495, 'lr': 0.0016776947638602318}. Best is trial 2 with value: 0.8278231276525102.
+22:04:46 tune mlp 3 0.82554
+[I 2026-12-06 22:04:46,774] Trial 3 finished with value: 0.8255405501285037 and parameters: {'h1': 128, 'h2': 32, 'alpha': 6.290644294586152e-05, 'lr': 0.001274787981335257}. Best is trial 2 with value: 0.8278231276525102.
+22:04:50 tune mlp 4 0.82809
+[I 2026-12-06 22:04:50,506] Trial 4 finished with value: 0.8280853649481156 and parameters: {'h1': 128, 'h2': 16, 'alpha': 0.062451395747430666, 'lr': 0.004539181484188687}. Best is trial 4 with value: 0.8280853649481156.
+22:04:53 tune mlp 5 0.82741
+[I 2026-12-06 22:04:53,292] Trial 5 finished with value: 0.8274051669646183 and parameters: {'h1': 32, 'h2': 16, 'alpha': 3.077180271250687e-05, 'lr': 0.0012082381465579805}. Best is trial 4 with value: 0.8280853649481156.
+22:04:57 tune mlp 6 0.82677
+[I 2026-12-06 22:04:57,462] Trial 6 finished with value: 0.8267661355053754 and parameters: {'h1': 64, 'h2': 16, 'alpha': 0.0012030178871154666, 'lr': 0.0013967495044111178}. Best is trial 4 with value: 0.8280853649481156.
+22:05:00 tune mlp 7 0.82712
+[I 2026-12-06 22:05:00,193] Trial 7 finished with value: 0.8271167414914897 and parameters: {'h1': 64, 'h2': 16, 'alpha': 0.002463768595899745, 'lr': 0.004013397132919496}. Best is trial 4 with value: 0.8280853649481156.
+22:05:03 tune mlp 8 0.82697
+[I 2026-12-06 22:05:03,308] Trial 8 finished with value: 0.8269674366092957 and parameters: {'h1': 64, 'h2': 32, 'alpha': 0.00012172958098369953, 'lr': 0.0030882549346208273}. Best is trial 4 with value: 0.8280853649481156.
+22:05:06 tune mlp 9 0.8266
+[I 2026-12-06 22:05:06,455] Trial 9 finished with value: 0.8265988084751156 and parameters: {'h1': 128, 'h2': 32, 'alpha': 1.9870215385428627e-05, 'lr': 0.00481889900290584}. Best is trial 4 with value: 0.8280853649481156.
+22:05:11 tune mlp 10 0.82789
+[I 2026-12-06 22:05:11,807] Trial 10 finished with value: 0.8278886199744951 and parameters: {'h1': 128, 'h2': 16, 'alpha': 0.005434316889713812, 'lr': 0.0005367604901799453}. Best is trial 4 with value: 0.8280853649481156.
+22:05:15 tune mlp 11 0.8267
+[I 2026-12-06 22:05:15,960] Trial 11 finished with value: 0.8267002840166559 and parameters: {'h1': 128, 'h2': 16, 'alpha': 0.0039643599451818275, 'lr': 0.00033744431162512523}. Best is trial 4 with value: 0.8280853649481156.
+22:05:20 tune mlp 12 0.82764
+[I 2026-12-06 22:05:20,216] Trial 12 finished with value: 0.8276431687099718 and parameters: {'h1': 128, 'h2': 16, 'alpha': 0.0639634508403427, 'lr': 0.000872238958469319}. Best is trial 4 with value: 0.8280853649481156.
+22:05:23 tune mlp 13 0.82767
+[I 2026-12-06 22:05:23,378] Trial 13 finished with value: 0.8276680733677947 and parameters: {'h1': 128, 'h2': 16, 'alpha': 0.04170430859750239, 'lr': 0.004675210849276066}. Best is trial 4 with value: 0.8280853649481156.
+22:05:27 tune mlp 14 0.82751
+[I 2026-12-06 22:05:27,969] Trial 14 finished with value: 0.8275084738918674 and parameters: {'h1': 128, 'h2': 16, 'alpha': 0.008060356241921791, 'lr': 0.0010436722312182226}. Best is trial 4 with value: 0.8280853649481156.
+22:05:32 tune mlp 15 0.8268
+[I 2026-12-06 22:05:32,710] Trial 15 finished with value: 0.8268015927370987 and parameters: {'h1': 128, 'h2': 32, 'alpha': 0.007005812306551092, 'lr': 0.001965696483127377}. Best is trial 4 with value: 0.8280853649481156.
+22:05:37 tune mlp 16 0.82763
+[I 2026-12-06 22:05:37,719] Trial 16 finished with value: 0.8276322606156997 and parameters: {'h1': 128, 'h2': 16, 'alpha': 0.0002250539121493991, 'lr': 0.0003869810536233924}. Best is trial 4 with value: 0.8280853649481156.
+22:05:40 tune mlp 17 0.82666
+[I 2026-12-06 22:05:40,796] Trial 17 finished with value: 0.8266605860650134 and parameters: {'h1': 64, 'h2': 16, 'alpha': 0.018908327050711448, 'lr': 0.0023454828487321686}. Best is trial 4 with value: 0.8280853649481156.
+22:05:44 tune mlp 18 0.82787
+[I 2026-12-06 22:05:44,563] Trial 18 finished with value: 0.8278703562548948 and parameters: {'h1': 128, 'h2': 16, 'alpha': 0.004117747674251608, 'lr': 0.0029675692862003718}. Best is trial 4 with value: 0.8280853649481156.
+22:05:49 tune mlp 19 0.82664
+[I 2026-12-06 22:05:49,214] Trial 19 finished with value: 0.8266435393189924 and parameters: {'h1': 64, 'h2': 16, 'alpha': 0.03200430734663614, 'lr': 0.00047925090711850745}. Best is trial 4 with value: 0.8280853649481156.
+22:06:11 final logreg_spline 0.8318253096958226 0.831825709836707 0.0006030013962397132 22
+22:07:11 final hgb 0.8348628830138718 0.8348685786973293 0.0005899097051405598 60
+22:07:47 final mlp 0.8312715009102409 0.8314698182339335 0.00040652545607844983 35
+22:07:57 final logreg_baseline 0.8310811287242881 0.8310822686886592 0.00046766002351895876 10
+22:07:59 blend equal 0.8338735675197435 0.8338738032918209

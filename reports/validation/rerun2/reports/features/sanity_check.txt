@@ -1,0 +1,29 @@
+Sample: 40000 rows, attrition rate 0.1779, 5-fold stratified, seed 42
+Model: HistGradientBoosting(150 iters, lr .08, 15 leaves); pipeline refit per fold.
+
+== Tree family: group ablation ==
+base (raw cols, no derived groups)     AUC 0.8247 (fold sd 0.0073)
+base + consistency                     AUC 0.8245 (fold sd 0.0072)   paired diff vs base -0.0002 (sd 0.0007)
+base + wellbeing                       AUC 0.8242 (fold sd 0.0072)   paired diff vs base -0.0005 (sd 0.0008)
+base + tenure_comp                     AUC 0.8249 (fold sd 0.0068)   paired diff vs base +0.0002 (sd 0.0012)
+base + all groups                      AUC 0.8243 (fold sd 0.0068)   paired diff vs base -0.0005 (sd 0.0012)
+all groups, drop job_role TE           AUC 0.8247 (fold sd 0.0063)   paired diff vs base -0.0001 (sd 0.0015)
+all groups, drop AI-tools + gender     AUC 0.8243 (fold sd 0.0067)   paired diff vs base -0.0004 (sd 0.0012)
+
+== Linear family (winsorize + scale) ==
+base                                   AUC 0.8268 (fold sd 0.0077)
+base + consistency                     AUC 0.8269 (fold sd 0.0077)   paired diff vs base +0.0001 (sd 0.0001)
+base + wellbeing                       AUC 0.8270 (fold sd 0.0076)   paired diff vs base +0.0001 (sd 0.0002)
+base + tenure_comp                     AUC 0.8267 (fold sd 0.0077)   paired diff vs base -0.0001 (sd 0.0002)
+base + all groups                      AUC 0.8269 (fold sd 0.0076)   paired diff vs base +0.0001 (sd 0.0002)
+
+== Leakage control: shuffled labels (expect AUC ~ 0.50) ==
+tree, all groups, permuted y           AUC 0.5038 (fold sd 0.0079)
+linear, all groups, permuted y         AUC 0.5025 (fold sd 0.0084)
+
+== Target-encoding check: job_role ==
+train-fold AUC of job_role TE (cross-fitted, as used): 0.4967
+train-fold AUC of naive in-sample role mean (leaky):  0.5172
+held-out AUC of job_role TE:                          0.5231
+
+Elapsed 17s
